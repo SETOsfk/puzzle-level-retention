@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where do players quit a puzzle game? | Sertan Şafak</title>
+<meta name="description" content="Players of a mobile puzzle game quit 1.75 times as fast on levels 14 to 20 as on the levels around them. An interactive level map, 32 methods compared, and the A/B test to run next.">
+<meta name="author" content="Sertan Şafak">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Sertan Şafak">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Oyuncular bulmaca oyununu nerede bırakıyor?">
+<meta property="og:description" content="1,7 milyon deneme: Oyuncular 14–20. bölümlerde oyunu, çevredeki bölümlere göre 1,75 kat hızlı bırakıyor. İnteraktif bölüm haritası ve önerilen A/B testi.">
+<meta property="og:url" content="https://setosfk.github.io/projects/puzzle-level-retention/">
+<meta property="og:image" content="https://setosfk.github.io/projects/puzzle-level-retention/og.png?v=20261226b">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Oyuncular bulmaca oyununu nerede bırakıyor?">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://setosfk.github.io/projects/puzzle-level-retention/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='18' r='13' fill='%2386063a'/%3E%3Ccircle cx='16' cy='14' r='13' fill='%23d6165c'/%3E%3Ccircle cx='16' cy='14' r='6' fill='%23fff'/%3E%3C/svg%3E">
+<script>try{if(localStorage.getItem("pd-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<header class="top in"><a href="https://setosfk.github.io/">Sertan Şafak</a><span class="crumb">/ <a href="https://setosfk.github.io/#analyses" data-i="crumb"></a></span><span class="sp"></span><button class="btn" id="lang" type="button"></button><button class="btn" id="theme" type="button"></button></header>
+<main>
+<div id="home" class="in">
+  <div class="txt"><h1 id="h1" tabindex="-1" data-i="h1"></h1><p data-i="lead"></p><p class="hint" data-i="hint"></p></div>
+  <div class="sea-map"><svg id="boat" aria-hidden="true"></svg><ol id="isles"></ol></div>
+</div>
+<div id="deck" class="in" hidden>
+<nav class="steps"><a class="btn" href="#" data-i="map0"></a><div id="dots"></div></nav>
+<div class="shore">
+<section data-w="1" hidden><span class="stage"></span><h2 tabindex="-1"></h2><p data-i="pw1"></p>
+  <div class="maprow">
+    <div><div class="ctl"><button class="btn go" id="play" type="button"></button><button class="btn" id="v1" type="button" data-i="v1"></button><button class="btn" id="v2" type="button" data-i="v2"></button></div>
+      <svg id="map" role="group"></svg>
+      <div class="key"><span data-i="k0"></span><i></i><span data-i="k1"></span><i class="z"></i><span data-i="zone"></span></div></div>
+    <div class="side"><div class="panel lv" id="lv" aria-live="polite"></div><div class="panel run" id="run"></div></div>
+  </div></section>
+<section data-w="2" hidden><span class="stage"></span><h2 tabindex="-1"></h2><p data-i="p2"></p>
+  <p class="note" data-i="hill" style="margin-top:22px"></p><svg id="land" role="img"></svg><p class="note" id="sea"></p>
+  <div class="ctl" style="margin-top:12px"><button class="btn" id="p2b" type="button" data-i="prev"></button><button class="btn" id="p2n" type="button" data-i="next"></button><b id="r1" aria-live="polite"></b></div><p class="note" data-i="rl"></p></section>
+<section data-w="3" hidden><span class="stage"></span><h2 tabindex="-1"></h2><p data-i="p3"></p>
+  <div class="duo"><div><h3 data-i="c3"></h3><ul class="bds four" id="raw"></ul><p class="note" data-i="tile1"></p><p data-i="n3"></p></div>
+  <div><h3 data-i="c4"></h3><svg class="ch" id="odds" role="img"></svg><p class="note" data-i="n4"></p></div></div></section>
+<section data-w="4" hidden><span class="stage"></span><h2 tabindex="-1"></h2><p data-i="p4"></p>
+  <div class="duo"><div class="panel ticket"><dl class="dl" id="plan"></dl></div>
+  <div><h3 data-i="c5"></h3><p><label for="eff" data-i="eff"></label> <b id="effv"></b></p><input type="range" id="eff" min="40" max="100" step="5" value="100"><div class="need" id="need"></div><p class="note"><span data-i="per1"></span>. <span data-i="n5"></span></p></div></div></section>
+<section data-w="5" hidden><span class="stage"></span><h2 tabindex="-1"></h2><p data-i="p6"></p>
+  <h3 data-i="c6" style="margin-top:28px"></h3><ul class="bds four big" id="gift"></ul><p class="note" data-i="tile2"></p><p data-i="n6"></p></section>
+<section data-w="6" hidden><span class="stage"></span><h2 tabindex="-1"></h2>
+  <h3 data-i="c7" style="margin-top:20px"></h3><ul class="bds five" id="risk"></ul><p class="note" data-i="tile3"></p><p data-i="n7"></p>
+  <h3 data-i="c8" style="margin-top:40px"></h3><ul class="bds four" id="types"></ul><p data-i="n8"></p></section>
+<section data-w="7" hidden><span class="stage"></span><h2 tabindex="-1"></h2><p data-i="p5"></p>
+  <div class="lk" id="lk"></div>
+  <div class="trays"><div class="panel" id="trays"></div><div class="side"><div class="panel lv" id="card" aria-live="polite"></div></div></div>
+  <details><summary data-i="tb"></summary><div class="scroll" id="table"></div></details></section>
+<section data-w="8" hidden><span class="stage"></span><h2 tabindex="-1"></h2>
+  <div class="book"><div><h3 data-i="b2"></h3><ul id="care"></ul></div><div><h3 data-i="f1"></h3><p data-i="src"></p><h3 data-i="f2"></h3><p data-i="how"></p><pre>python analyze.py DATA_DIR results/results.json
+python compare.py DATA_DIR results
+cd floodit && python players.py players.csv</pre><p><a data-i="code" href="https://github.com/SETOsfk/puzzle-level-retention"></a></p><h3 data-i="f3"></h3><p><a href="https://setosfk.github.io/">Sertan Şafak</a> · <a href="https://linkedin.com/in/sertansafak">LinkedIn</a> · <a href="https://github.com/SETOsfk">GitHub</a></p><p class="note" data-i="upd"></p></div></div></section>
+</div>
+<a class="btn go" id="next" href="#2"></a>
+</div>
+</main>
+<script>
+const D=/*DATA*/null;
+</script>
+<script src="page.js"></script>
+</body></html>

@@ -1,0 +1,2300 @@
+{
+ "overview": {
+  "attempts": 2125029,
+  "players": 13589,
+  "levels": 1509,
+  "pass_rate": 0.5277490330720193,
+  "help_rate": 0.04396551764705329,
+  "first": "2020-02-01 00:00:20",
+  "last": "2020-02-04 23:59:59",
+  "labelled": 10816,
+  "lost_rate": 0.33570636094674555
+ },
+ "levels": [
+  {
+   "level_id": 1,
+   "pos": 1,
+   "reached": 9966,
+   "first_try_pass": 0.9650812763395545,
+   "avg_tries": 1.0563917318884206,
+   "help_share": 0.0,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.0005017057997190448
+  },
+  {
+   "level_id": 2,
+   "pos": 2,
+   "reached": 9838,
+   "first_try_pass": 0.9945110794877008,
+   "avg_tries": 1.0097580809107543,
+   "help_share": 0.0,
+   "stuck_lost": 2,
+   "stuck_lost_rate": 0.00020329335230737954
+  },
+  {
+   "level_id": 3,
+   "pos": 3,
+   "reached": 9786,
+   "first_try_pass": 0.9914163090128756,
+   "avg_tries": 1.01062742693644,
+   "help_share": 0.0,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.00030656039239730225
+  },
+  {
+   "level_id": 4,
+   "pos": 4,
+   "reached": 9734,
+   "first_try_pass": 0.9952742962810767,
+   "avg_tries": 1.0101705362646394,
+   "help_share": 0.0,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 5,
+   "pos": 5,
+   "reached": 9763,
+   "first_try_pass": 0.9351633719143706,
+   "avg_tries": 1.0830687288743215,
+   "help_share": 0.00020485506504148315,
+   "stuck_lost": 13,
+   "stuck_lost_rate": 0.0013315579227696406
+  },
+  {
+   "level_id": 6,
+   "pos": 6,
+   "reached": 9697,
+   "first_try_pass": 0.9870062906053418,
+   "avg_tries": 1.0137155821388057,
+   "help_share": 0.0,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.0005156233886769104
+  },
+  {
+   "level_id": 7,
+   "pos": 7,
+   "reached": 9671,
+   "first_try_pass": 0.9773549788026057,
+   "avg_tries": 1.0287457346706648,
+   "help_share": 0.00010340192327577293,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.0005170096163788646
+  },
+  {
+   "level_id": 8,
+   "pos": 8,
+   "reached": 9666,
+   "first_try_pass": 0.9397889509621353,
+   "avg_tries": 1.0736602524312022,
+   "help_share": 0.00031036623215394165,
+   "stuck_lost": 11,
+   "stuck_lost_rate": 0.001138009517897786
+  },
+  {
+   "level_id": 9,
+   "pos": 9,
+   "reached": 9508,
+   "first_try_pass": 0.9689734960033656,
+   "avg_tries": 1.0376525031552377,
+   "help_share": 0.00010517458981909971,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.0006310475389145982
+  },
+  {
+   "level_id": 10,
+   "pos": 10,
+   "reached": 9531,
+   "first_try_pass": 0.9356835589130207,
+   "avg_tries": 1.1645157905781136,
+   "help_share": 0.0017836533417269962,
+   "stuck_lost": 26,
+   "stuck_lost_rate": 0.0027279404049942294
+  },
+  {
+   "level_id": 11,
+   "pos": 11,
+   "reached": 9452,
+   "first_try_pass": 0.9348286077020737,
+   "avg_tries": 1.1310833685992383,
+   "help_share": 0.0012695725772323319,
+   "stuck_lost": 15,
+   "stuck_lost_rate": 0.0015869657215404147
+  },
+  {
+   "level_id": 12,
+   "pos": 12,
+   "reached": 9405,
+   "first_try_pass": 0.9666135034556087,
+   "avg_tries": 1.0476342371079213,
+   "help_share": 0.0006379585326953748,
+   "stuck_lost": 7,
+   "stuck_lost_rate": 0.0007442849548112706
+  },
+  {
+   "level_id": 13,
+   "pos": 13,
+   "reached": 9374,
+   "first_try_pass": 0.9980797951781524,
+   "avg_tries": 1.0027736291871132,
+   "help_share": 0.001173458502240239,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.00010667804565820355
+  },
+  {
+   "level_id": 14,
+   "pos": 14,
+   "reached": 9435,
+   "first_try_pass": 0.7496555378908321,
+   "avg_tries": 1.3814520402755697,
+   "help_share": 0.15315315315315314,
+   "stuck_lost": 42,
+   "stuck_lost_rate": 0.004451510333863275
+  },
+  {
+   "level_id": 15,
+   "pos": 15,
+   "reached": 9247,
+   "first_try_pass": 0.9404131069536066,
+   "avg_tries": 1.088785552070942,
+   "help_share": 0.06229047258570347,
+   "stuck_lost": 20,
+   "stuck_lost_rate": 0.002162863631448037
+  },
+  {
+   "level_id": 16,
+   "pos": 16,
+   "reached": 9233,
+   "first_try_pass": 0.9945846420448392,
+   "avg_tries": 1.006498429546193,
+   "help_share": 0.00530705079605762,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.00043322863641286687
+  },
+  {
+   "level_id": 17,
+   "pos": 17,
+   "reached": 9149,
+   "first_try_pass": 0.8398732101869056,
+   "avg_tries": 1.1991474478085036,
+   "help_share": 0.08350639414143622,
+   "stuck_lost": 18,
+   "stuck_lost_rate": 0.0019674281342223193
+  },
+  {
+   "level_id": 18,
+   "pos": 18,
+   "reached": 9099,
+   "first_try_pass": 0.729860424222442,
+   "avg_tries": 1.3956478733926805,
+   "help_share": 0.08660292339817563,
+   "stuck_lost": 29,
+   "stuck_lost_rate": 0.0031871634245521484
+  },
+  {
+   "level_id": 19,
+   "pos": 19,
+   "reached": 8987,
+   "first_try_pass": 0.7943696450428397,
+   "avg_tries": 1.3244686769778569,
+   "help_share": 0.05252030711027039,
+   "stuck_lost": 36,
+   "stuck_lost_rate": 0.004005786135529097
+  },
+  {
+   "level_id": 20,
+   "pos": 20,
+   "reached": 8871,
+   "first_try_pass": 0.8575132454063803,
+   "avg_tries": 1.1865629579528802,
+   "help_share": 0.023334460601961447,
+   "stuck_lost": 19,
+   "stuck_lost_rate": 0.002141810393416751
+  },
+  {
+   "level_id": 21,
+   "pos": 21,
+   "reached": 8757,
+   "first_try_pass": 0.9040767386091128,
+   "avg_tries": 1.1108827223935138,
+   "help_share": 0.009135548703894028,
+   "stuck_lost": 11,
+   "stuck_lost_rate": 0.0012561379467854288
+  },
+  {
+   "level_id": 22,
+   "pos": 22,
+   "reached": 8716,
+   "first_try_pass": 0.9081000458926113,
+   "avg_tries": 1.1416934373565857,
+   "help_share": 0.050481872418540616,
+   "stuck_lost": 15,
+   "stuck_lost_rate": 0.0017209729233593392
+  },
+  {
+   "level_id": 23,
+   "pos": 23,
+   "reached": 8719,
+   "first_try_pass": 0.8387429751118247,
+   "avg_tries": 1.2343158619107695,
+   "help_share": 0.023397178575524716,
+   "stuck_lost": 18,
+   "stuck_lost_rate": 0.0020644569331345337
+  },
+  {
+   "level_id": 24,
+   "pos": 24,
+   "reached": 8598,
+   "first_try_pass": 0.8909048615957199,
+   "avg_tries": 1.1295650151197953,
+   "help_share": 0.04233542684345196,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.0003489183531053733
+  },
+  {
+   "level_id": 25,
+   "pos": 25,
+   "reached": 8536,
+   "first_try_pass": 0.8697282099343955,
+   "avg_tries": 1.1544048734770385,
+   "help_share": 0.04732895970009372,
+   "stuck_lost": 11,
+   "stuck_lost_rate": 0.001288659793814433
+  },
+  {
+   "level_id": 26,
+   "pos": 26,
+   "reached": 8471,
+   "first_try_pass": 0.7774760949120529,
+   "avg_tries": 1.269507732263015,
+   "help_share": 0.025734860110966828,
+   "stuck_lost": 20,
+   "stuck_lost_rate": 0.002360996340455672
+  },
+  {
+   "level_id": 27,
+   "pos": 27,
+   "reached": 8331,
+   "first_try_pass": 0.9194574480854639,
+   "avg_tries": 1.0932661145120635,
+   "help_share": 0.014043932301044292,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.0006001680470531749
+  },
+  {
+   "level_id": 28,
+   "pos": 28,
+   "reached": 8336,
+   "first_try_pass": 0.8248560460652591,
+   "avg_tries": 1.2316458733205373,
+   "help_share": 0.0213531669865643,
+   "stuck_lost": 12,
+   "stuck_lost_rate": 0.0014395393474088292
+  },
+  {
+   "level_id": 29,
+   "pos": 29,
+   "reached": 8221,
+   "first_try_pass": 0.9759153387665734,
+   "avg_tries": 1.0290718890645907,
+   "help_share": 0.006325264566354458,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0001216397031991242
+  },
+  {
+   "level_id": 30,
+   "pos": 30,
+   "reached": 8228,
+   "first_try_pass": 0.7780748663101604,
+   "avg_tries": 1.3315508021390374,
+   "help_share": 0.022119591638308216,
+   "stuck_lost": 7,
+   "stuck_lost_rate": 0.000850753524550316
+  },
+  {
+   "level_id": 31,
+   "pos": 31,
+   "reached": 8229,
+   "first_try_pass": 0.7209867541621097,
+   "avg_tries": 1.416940089925872,
+   "help_share": 0.060274638473690606,
+   "stuck_lost": 18,
+   "stuck_lost_rate": 0.002187386073641998
+  },
+  {
+   "level_id": 32,
+   "pos": 32,
+   "reached": 8174,
+   "first_try_pass": 0.6508441399559579,
+   "avg_tries": 1.6548813310496697,
+   "help_share": 0.06300464888671398,
+   "stuck_lost": 32,
+   "stuck_lost_rate": 0.003914851969659897
+  },
+  {
+   "level_id": 33,
+   "pos": 33,
+   "reached": 8009,
+   "first_try_pass": 0.9139717817455363,
+   "avg_tries": 1.1891621925334,
+   "help_share": 0.02347359220876514,
+   "stuck_lost": 10,
+   "stuck_lost_rate": 0.001248595330253465
+  },
+  {
+   "level_id": 34,
+   "pos": 34,
+   "reached": 7915,
+   "first_try_pass": 0.912065698041693,
+   "avg_tries": 1.1102969046114972,
+   "help_share": 0.24384080859128238,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.0003790271636133923
+  },
+  {
+   "level_id": 35,
+   "pos": 35,
+   "reached": 7909,
+   "first_try_pass": 0.8232393475787078,
+   "avg_tries": 1.2685548109748388,
+   "help_share": 0.1292198760905298,
+   "stuck_lost": 7,
+   "stuck_lost_rate": 0.0008850676444556834
+  },
+  {
+   "level_id": 36,
+   "pos": 36,
+   "reached": 7845,
+   "first_try_pass": 0.9618865519439134,
+   "avg_tries": 1.0591459528362015,
+   "help_share": 0.011089866156787764,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.0005098789037603569
+  },
+  {
+   "level_id": 37,
+   "pos": 37,
+   "reached": 7803,
+   "first_try_pass": 0.7559912854030502,
+   "avg_tries": 1.3590926566705113,
+   "help_share": 0.22773292323465333,
+   "stuck_lost": 15,
+   "stuck_lost_rate": 0.0019223375624759708
+  },
+  {
+   "level_id": 38,
+   "pos": 38,
+   "reached": 7735,
+   "first_try_pass": 0.7212669683257918,
+   "avg_tries": 1.4726567550096963,
+   "help_share": 0.1570782159017453,
+   "stuck_lost": 10,
+   "stuck_lost_rate": 0.001292824822236587
+  },
+  {
+   "level_id": 39,
+   "pos": 39,
+   "reached": 7654,
+   "first_try_pass": 0.7985367128298929,
+   "avg_tries": 1.2921348314606742,
+   "help_share": 0.1366605696367912,
+   "stuck_lost": 7,
+   "stuck_lost_rate": 0.0009145544813169584
+  },
+  {
+   "level_id": 40,
+   "pos": 40,
+   "reached": 7626,
+   "first_try_pass": 0.6059533175976921,
+   "avg_tries": 1.7115132441646996,
+   "help_share": 0.15171780750065564,
+   "stuck_lost": 29,
+   "stuck_lost_rate": 0.003802779963283504
+  },
+  {
+   "level_id": 41,
+   "pos": 41,
+   "reached": 7563,
+   "first_try_pass": 0.6277932037551236,
+   "avg_tries": 1.5915641941028693,
+   "help_share": 0.06875578474150469,
+   "stuck_lost": 12,
+   "stuck_lost_rate": 0.0015866719555731853
+  },
+  {
+   "level_id": 42,
+   "pos": 42,
+   "reached": 7487,
+   "first_try_pass": 0.5918258314411647,
+   "avg_tries": 1.7689328168825964,
+   "help_share": 0.07346066515293175,
+   "stuck_lost": 19,
+   "stuck_lost_rate": 0.0025377320689194604
+  },
+  {
+   "level_id": 43,
+   "pos": 43,
+   "reached": 7384,
+   "first_try_pass": 0.7750541711809318,
+   "avg_tries": 1.5809859154929577,
+   "help_share": 0.050920910075839654,
+   "stuck_lost": 13,
+   "stuck_lost_rate": 0.0017605633802816902
+  },
+  {
+   "level_id": 44,
+   "pos": 44,
+   "reached": 7269,
+   "first_try_pass": 0.7031228504608612,
+   "avg_tries": 1.47214197276104,
+   "help_share": 0.21020773146237445,
+   "stuck_lost": 15,
+   "stuck_lost_rate": 0.0020635575732562937
+  },
+  {
+   "level_id": 45,
+   "pos": 45,
+   "reached": 7212,
+   "first_try_pass": 0.6386577925679423,
+   "avg_tries": 1.625207986688852,
+   "help_share": 0.1719356627842485,
+   "stuck_lost": 13,
+   "stuck_lost_rate": 0.00180255130338325
+  },
+  {
+   "level_id": 46,
+   "pos": 46,
+   "reached": 7136,
+   "first_try_pass": 0.5929091928251121,
+   "avg_tries": 1.6582118834080717,
+   "help_share": 0.0930493273542601,
+   "stuck_lost": 15,
+   "stuck_lost_rate": 0.002102017937219731
+  },
+  {
+   "level_id": 47,
+   "pos": 47,
+   "reached": 7008,
+   "first_try_pass": 0.6872146118721462,
+   "avg_tries": 1.4960045662100456,
+   "help_share": 0.09403538812785388,
+   "stuck_lost": 12,
+   "stuck_lost_rate": 0.0017123287671232876
+  },
+  {
+   "level_id": 48,
+   "pos": 48,
+   "reached": 6901,
+   "first_try_pass": 0.8375597739458049,
+   "avg_tries": 1.2147514852919867,
+   "help_share": 0.08288653818287205,
+   "stuck_lost": 7,
+   "stuck_lost_rate": 0.0010143457469931894
+  },
+  {
+   "level_id": 49,
+   "pos": 49,
+   "reached": 6928,
+   "first_try_pass": 0.5157332563510393,
+   "avg_tries": 2.0096709006928406,
+   "help_share": 0.1372690531177829,
+   "stuck_lost": 14,
+   "stuck_lost_rate": 0.0020207852193995382
+  },
+  {
+   "level_id": 50,
+   "pos": 50,
+   "reached": 6860,
+   "first_try_pass": 0.5555393586005831,
+   "avg_tries": 1.820262390670554,
+   "help_share": 0.07755102040816327,
+   "stuck_lost": 15,
+   "stuck_lost_rate": 0.002186588921282799
+  },
+  {
+   "level_id": 51,
+   "pos": 51,
+   "reached": 6793,
+   "first_try_pass": 0.5508611806271162,
+   "avg_tries": 1.8393934933019285,
+   "help_share": 0.11320476961578095,
+   "stuck_lost": 8,
+   "stuck_lost_rate": 0.001177682908876785
+  },
+  {
+   "level_id": 52,
+   "pos": 52,
+   "reached": 6688,
+   "first_try_pass": 0.7311602870813397,
+   "avg_tries": 1.4641148325358853,
+   "help_share": 0.05308014354066986,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.0007476076555023923
+  },
+  {
+   "level_id": 53,
+   "pos": 53,
+   "reached": 6663,
+   "first_try_pass": 0.6522587423082695,
+   "avg_tries": 1.730601831007054,
+   "help_share": 0.1385261894041723,
+   "stuck_lost": 8,
+   "stuck_lost_rate": 0.0012006603631997599
+  },
+  {
+   "level_id": 54,
+   "pos": 54,
+   "reached": 6543,
+   "first_try_pass": 0.7687605074125019,
+   "avg_tries": 1.4696622344490295,
+   "help_share": 0.06281522237505731,
+   "stuck_lost": 9,
+   "stuck_lost_rate": 0.001375515818431912
+  },
+  {
+   "level_id": 55,
+   "pos": 55,
+   "reached": 6496,
+   "first_try_pass": 0.854679802955665,
+   "avg_tries": 1.2880233990147782,
+   "help_share": 0.048337438423645324,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.000769704433497537
+  },
+  {
+   "level_id": 56,
+   "pos": 56,
+   "reached": 6440,
+   "first_try_pass": 0.7588509316770187,
+   "avg_tries": 1.3925465838509317,
+   "help_share": 0.06133540372670807,
+   "stuck_lost": 7,
+   "stuck_lost_rate": 0.0010869565217391304
+  },
+  {
+   "level_id": 57,
+   "pos": 57,
+   "reached": 6368,
+   "first_try_pass": 0.7328831658291457,
+   "avg_tries": 1.5880967336683418,
+   "help_share": 0.07914572864321608,
+   "stuck_lost": 10,
+   "stuck_lost_rate": 0.00157035175879397
+  },
+  {
+   "level_id": 58,
+   "pos": 58,
+   "reached": 6274,
+   "first_try_pass": 0.8528849218999044,
+   "avg_tries": 1.2311125278928914,
+   "help_share": 0.04319413452343003,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.0007969397513547976
+  },
+  {
+   "level_id": 59,
+   "pos": 59,
+   "reached": 6265,
+   "first_try_pass": 0.7436552274541102,
+   "avg_tries": 1.49561053471668,
+   "help_share": 0.060494812450119714,
+   "stuck_lost": 10,
+   "stuck_lost_rate": 0.0015961691939345571
+  },
+  {
+   "level_id": 60,
+   "pos": 60,
+   "reached": 6239,
+   "first_try_pass": 0.8435646738259337,
+   "avg_tries": 1.2482769674627343,
+   "help_share": 0.05994550408719346,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.00048084628946946624
+  },
+  {
+   "level_id": 116,
+   "pos": 61,
+   "reached": 6251,
+   "first_try_pass": 0.6418173092305232,
+   "avg_tries": 1.9115341545352744,
+   "help_share": 0.07726763717805152,
+   "stuck_lost": 9,
+   "stuck_lost_rate": 0.0014397696368581027
+  },
+  {
+   "level_id": 61,
+   "pos": 62,
+   "reached": 6182,
+   "first_try_pass": 0.6771271433193141,
+   "avg_tries": 1.6562601099967649,
+   "help_share": 0.13684891620834683,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.0009705596894208993
+  },
+  {
+   "level_id": 62,
+   "pos": 63,
+   "reached": 6125,
+   "first_try_pass": 0.6697142857142857,
+   "avg_tries": 1.6440816326530612,
+   "help_share": 0.053877551020408164,
+   "stuck_lost": 8,
+   "stuck_lost_rate": 0.0013061224489795918
+  },
+  {
+   "level_id": 63,
+   "pos": 64,
+   "reached": 6043,
+   "first_try_pass": 0.6665563461856694,
+   "avg_tries": 1.7183518120139003,
+   "help_share": 0.09101439682277014,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.0004964421644878371
+  },
+  {
+   "level_id": 64,
+   "pos": 65,
+   "reached": 5986,
+   "first_try_pass": 0.6491814233210825,
+   "avg_tries": 1.767958569996659,
+   "help_share": 0.09204811226194454,
+   "stuck_lost": 11,
+   "stuck_lost_rate": 0.0018376211159371867
+  },
+  {
+   "level_id": 65,
+   "pos": 66,
+   "reached": 5844,
+   "first_try_pass": 0.7217659137577002,
+   "avg_tries": 1.5388432580424367,
+   "help_share": 0.07186858316221766,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.001026694045174538
+  },
+  {
+   "level_id": 66,
+   "pos": 67,
+   "reached": 5795,
+   "first_try_pass": 0.7687661777394306,
+   "avg_tries": 1.3867126833477135,
+   "help_share": 0.051251078515962036,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.0008628127696289905
+  },
+  {
+   "level_id": 67,
+   "pos": 68,
+   "reached": 5784,
+   "first_try_pass": 0.6884508990318119,
+   "avg_tries": 1.629149377593361,
+   "help_share": 0.062413554633471646,
+   "stuck_lost": 7,
+   "stuck_lost_rate": 0.0012102351313969572
+  },
+  {
+   "level_id": 68,
+   "pos": 69,
+   "reached": 5742,
+   "first_try_pass": 0.7614071752002787,
+   "avg_tries": 1.502438174851968,
+   "help_share": 0.07523510971786834,
+   "stuck_lost": 7,
+   "stuck_lost_rate": 0.0012190874259839777
+  },
+  {
+   "level_id": 69,
+   "pos": 70,
+   "reached": 5660,
+   "first_try_pass": 0.7231448763250884,
+   "avg_tries": 1.4840989399293287,
+   "help_share": 0.04257950530035336,
+   "stuck_lost": 7,
+   "stuck_lost_rate": 0.0012367491166077739
+  },
+  {
+   "level_id": 70,
+   "pos": 71,
+   "reached": 5671,
+   "first_try_pass": 0.528478222535708,
+   "avg_tries": 1.8688062070181626,
+   "help_share": 0.08446482101922059,
+   "stuck_lost": 7,
+   "stuck_lost_rate": 0.0012343502027861047
+  },
+  {
+   "level_id": 71,
+   "pos": 72,
+   "reached": 5594,
+   "first_try_pass": 0.6751877011083304,
+   "avg_tries": 1.809974973185556,
+   "help_share": 0.07829817661780479,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.000893814801573114
+  },
+  {
+   "level_id": 72,
+   "pos": 73,
+   "reached": 5493,
+   "first_try_pass": 0.5539777899144366,
+   "avg_tries": 2.085927544147096,
+   "help_share": 0.12288367012561442,
+   "stuck_lost": 16,
+   "stuck_lost_rate": 0.0029127981066812306
+  },
+  {
+   "level_id": 73,
+   "pos": 74,
+   "reached": 5431,
+   "first_try_pass": 0.416129626219849,
+   "avg_tries": 2.5396796170134412,
+   "help_share": 0.15098508561959123,
+   "stuck_lost": 26,
+   "stuck_lost_rate": 0.00478733198306021
+  },
+  {
+   "level_id": 74,
+   "pos": 75,
+   "reached": 5255,
+   "first_try_pass": 0.5745004757373929,
+   "avg_tries": 1.9771646051379639,
+   "help_share": 0.09628924833491913,
+   "stuck_lost": 11,
+   "stuck_lost_rate": 0.0020932445290199808
+  },
+  {
+   "level_id": 75,
+   "pos": 76,
+   "reached": 5179,
+   "first_try_pass": 0.49913110639119523,
+   "avg_tries": 2.2973547016798608,
+   "help_share": 0.09654373431164318,
+   "stuck_lost": 17,
+   "stuck_lost_rate": 0.003282486966595868
+  },
+  {
+   "level_id": 76,
+   "pos": 77,
+   "reached": 5072,
+   "first_try_pass": 0.5924684542586751,
+   "avg_tries": 2.0766955835962144,
+   "help_share": 0.11888801261829653,
+   "stuck_lost": 9,
+   "stuck_lost_rate": 0.001774447949526814
+  },
+  {
+   "level_id": 77,
+   "pos": 78,
+   "reached": 4959,
+   "first_try_pass": 0.6404517039725751,
+   "avg_tries": 1.7973381730187539,
+   "help_share": 0.07259528130671507,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.0012099213551119178
+  },
+  {
+   "level_id": 78,
+   "pos": 79,
+   "reached": 4930,
+   "first_try_pass": 0.5113590263691684,
+   "avg_tries": 2.2752535496957402,
+   "help_share": 0.11663286004056796,
+   "stuck_lost": 13,
+   "stuck_lost_rate": 0.002636916835699797
+  },
+  {
+   "level_id": 79,
+   "pos": 80,
+   "reached": 4815,
+   "first_try_pass": 0.5489096573208723,
+   "avg_tries": 2.0809968847352023,
+   "help_share": 0.09096573208722741,
+   "stuck_lost": 10,
+   "stuck_lost_rate": 0.0020768431983385254
+  },
+  {
+   "level_id": 80,
+   "pos": 81,
+   "reached": 4725,
+   "first_try_pass": 0.6006349206349206,
+   "avg_tries": 2.0285714285714285,
+   "help_share": 0.07407407407407407,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.0012698412698412698
+  },
+  {
+   "level_id": 81,
+   "pos": 82,
+   "reached": 4694,
+   "first_try_pass": 0.4612270984235194,
+   "avg_tries": 2.1033233915636984,
+   "help_share": 0.08564124414145718,
+   "stuck_lost": 7,
+   "stuck_lost_rate": 0.0014912654452492544
+  },
+  {
+   "level_id": 82,
+   "pos": 83,
+   "reached": 4590,
+   "first_try_pass": 0.5699346405228758,
+   "avg_tries": 1.9128540305010893,
+   "help_share": 0.06405228758169934,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.00130718954248366
+  },
+  {
+   "level_id": 117,
+   "pos": 84,
+   "reached": 4514,
+   "first_try_pass": 0.6960567124501551,
+   "avg_tries": 1.647984049623394,
+   "help_share": 0.0669029685423128,
+   "stuck_lost": 2,
+   "stuck_lost_rate": 0.00044306601683650863
+  },
+  {
+   "level_id": 83,
+   "pos": 85,
+   "reached": 4482,
+   "first_try_pass": 0.7012494422132977,
+   "avg_tries": 1.645470771976796,
+   "help_share": 0.0642570281124498,
+   "stuck_lost": 2,
+   "stuck_lost_rate": 0.0004462293618920125
+  },
+  {
+   "level_id": 84,
+   "pos": 86,
+   "reached": 4469,
+   "first_try_pass": 0.5974490937569926,
+   "avg_tries": 1.9727008279257106,
+   "help_share": 0.09308570149921683,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.0011188185276348177
+  },
+  {
+   "level_id": 85,
+   "pos": 87,
+   "reached": 4420,
+   "first_try_pass": 0.5466063348416289,
+   "avg_tries": 1.9552036199095022,
+   "help_share": 0.09592760180995476,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.0009049773755656109
+  },
+  {
+   "level_id": 86,
+   "pos": 88,
+   "reached": 4364,
+   "first_try_pass": 0.6771310724106324,
+   "avg_tries": 1.7919340054995416,
+   "help_share": 0.06782768102658111,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.001374885426214482
+  },
+  {
+   "level_id": 87,
+   "pos": 89,
+   "reached": 4311,
+   "first_try_pass": 0.6309440964973324,
+   "avg_tries": 1.71955462769659,
+   "help_share": 0.05335189051264208,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.0009278589654372535
+  },
+  {
+   "level_id": 88,
+   "pos": 90,
+   "reached": 4282,
+   "first_try_pass": 0.6256422232601588,
+   "avg_tries": 1.8306865950490425,
+   "help_share": 0.059785147127510506,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.0014012143858010276
+  },
+  {
+   "level_id": 89,
+   "pos": 91,
+   "reached": 4242,
+   "first_try_pass": 0.5853371051390853,
+   "avg_tries": 1.9354078264969354,
+   "help_share": 0.0843941537010844,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.0011786892975011788
+  },
+  {
+   "level_id": 90,
+   "pos": 92,
+   "reached": 4206,
+   "first_try_pass": 0.4198763670946267,
+   "avg_tries": 2.515691868758916,
+   "help_share": 0.10223490252020923,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.0014265335235378032
+  },
+  {
+   "level_id": 91,
+   "pos": 93,
+   "reached": 4124,
+   "first_try_pass": 0.5899612027158099,
+   "avg_tries": 2.0863239573229873,
+   "help_share": 0.09165858389912707,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.001454898157129001
+  },
+  {
+   "level_id": 92,
+   "pos": 94,
+   "reached": 4083,
+   "first_try_pass": 0.52069556698506,
+   "avg_tries": 2.180749448934607,
+   "help_share": 0.07469997550820476,
+   "stuck_lost": 2,
+   "stuck_lost_rate": 0.0004898359049718344
+  },
+  {
+   "level_id": 122,
+   "pos": 95,
+   "reached": 4010,
+   "first_try_pass": 0.6518703241895262,
+   "avg_tries": 1.7463840399002495,
+   "help_share": 0.04638403990024938,
+   "stuck_lost": 2,
+   "stuck_lost_rate": 0.0004987531172069825
+  },
+  {
+   "level_id": 93,
+   "pos": 96,
+   "reached": 3970,
+   "first_try_pass": 0.5695214105793451,
+   "avg_tries": 2.1876574307304786,
+   "help_share": 0.1269521410579345,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.0010075566750629723
+  },
+  {
+   "level_id": 94,
+   "pos": 97,
+   "reached": 3940,
+   "first_try_pass": 0.5383248730964467,
+   "avg_tries": 2.1398477157360407,
+   "help_share": 0.08223350253807106,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.0010152284263959391
+  },
+  {
+   "level_id": 95,
+   "pos": 98,
+   "reached": 3873,
+   "first_try_pass": 0.5571908081590499,
+   "avg_tries": 2.2016524657887944,
+   "help_share": 0.07565194939323522,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.0010327911179963851
+  },
+  {
+   "level_id": 96,
+   "pos": 99,
+   "reached": 3814,
+   "first_try_pass": 0.6164132144729942,
+   "avg_tries": 1.8723125327739905,
+   "help_share": 0.08075511274252753,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.00026219192448872575
+  },
+  {
+   "level_id": 97,
+   "pos": 100,
+   "reached": 3788,
+   "first_try_pass": 0.5058078141499472,
+   "avg_tries": 2.2869588173178457,
+   "help_share": 0.12117212249208026,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.0010559662090813093
+  },
+  {
+   "level_id": 98,
+   "pos": 101,
+   "reached": 3734,
+   "first_try_pass": 0.4895554365291912,
+   "avg_tries": 2.5701660417782537,
+   "help_share": 0.08891269416175683,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.0010712372790573112
+  },
+  {
+   "level_id": 99,
+   "pos": 102,
+   "reached": 3667,
+   "first_try_pass": 0.4458685574038724,
+   "avg_tries": 2.6978456503954185,
+   "help_share": 0.09871829833651487,
+   "stuck_lost": 7,
+   "stuck_lost_rate": 0.0019089173711480775
+  },
+  {
+   "level_id": 100,
+   "pos": 103,
+   "reached": 3581,
+   "first_try_pass": 0.578888578609327,
+   "avg_tries": 2.0977380619938564,
+   "help_share": 0.0751186819324211,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.00027925160569673273
+  },
+  {
+   "level_id": 101,
+   "pos": 104,
+   "reached": 3525,
+   "first_try_pass": 0.5231205673758865,
+   "avg_tries": 2.533900709219858,
+   "help_share": 0.11290780141843972,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.00028368794326241134
+  },
+  {
+   "level_id": 102,
+   "pos": 105,
+   "reached": 3486,
+   "first_try_pass": 0.49827882960413084,
+   "avg_tries": 2.470166379804934,
+   "help_share": 0.08577165806081469,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.0017211703958691911
+  },
+  {
+   "level_id": 103,
+   "pos": 106,
+   "reached": 3426,
+   "first_try_pass": 0.4973730297723292,
+   "avg_tries": 2.4375364856976067,
+   "help_share": 0.09573847051955633,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.0008756567425569177
+  },
+  {
+   "level_id": 104,
+   "pos": 107,
+   "reached": 3340,
+   "first_try_pass": 0.442814371257485,
+   "avg_tries": 2.589820359281437,
+   "help_share": 0.09760479041916167,
+   "stuck_lost": 11,
+   "stuck_lost_rate": 0.0032934131736526945
+  },
+  {
+   "level_id": 105,
+   "pos": 108,
+   "reached": 3273,
+   "first_try_pass": 0.5453712190650779,
+   "avg_tries": 2.4139932783379163,
+   "help_share": 0.10571341277115796,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.0009165902841429881
+  },
+  {
+   "level_id": 106,
+   "pos": 109,
+   "reached": 3223,
+   "first_try_pass": 0.44306546695625193,
+   "avg_tries": 2.783121315544524,
+   "help_share": 0.11386906608749613,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.001861619609059882
+  },
+  {
+   "level_id": 107,
+   "pos": 110,
+   "reached": 3159,
+   "first_try_pass": 0.6245647356758468,
+   "avg_tries": 2.0142450142450143,
+   "help_share": 0.0731244064577398,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.000949667616334283
+  },
+  {
+   "level_id": 108,
+   "pos": 111,
+   "reached": 3122,
+   "first_try_pass": 0.47053171044202435,
+   "avg_tries": 2.5672645739910314,
+   "help_share": 0.0877642536835362,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.0012812299807815502
+  },
+  {
+   "level_id": 109,
+   "pos": 112,
+   "reached": 3064,
+   "first_try_pass": 0.5489556135770235,
+   "avg_tries": 2.180809399477807,
+   "help_share": 0.07343342036553525,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.0013054830287206266
+  },
+  {
+   "level_id": 110,
+   "pos": 113,
+   "reached": 3007,
+   "first_try_pass": 0.6228799467908214,
+   "avg_tries": 1.917858330562022,
+   "help_share": 0.08380445626870635,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0003325573661456601
+  },
+  {
+   "level_id": 111,
+   "pos": 114,
+   "reached": 3002,
+   "first_try_pass": 0.46802131912058625,
+   "avg_tries": 2.4540306462358425,
+   "help_share": 0.09560293137908062,
+   "stuck_lost": 2,
+   "stuck_lost_rate": 0.0006662225183211193
+  },
+  {
+   "level_id": 112,
+   "pos": 115,
+   "reached": 2966,
+   "first_try_pass": 0.3590694538098449,
+   "avg_tries": 3.0731625084288603,
+   "help_share": 0.1368846931894808,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.00033715441672285906
+  },
+  {
+   "level_id": 113,
+   "pos": 116,
+   "reached": 2903,
+   "first_try_pass": 0.5511539786427834,
+   "avg_tries": 2.2132276954874266,
+   "help_share": 0.10058560110230795,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0003444712366517396
+  },
+  {
+   "level_id": 114,
+   "pos": 117,
+   "reached": 2875,
+   "first_try_pass": 0.5283478260869565,
+   "avg_tries": 2.6278260869565218,
+   "help_share": 0.11269565217391304,
+   "stuck_lost": 2,
+   "stuck_lost_rate": 0.0006956521739130435
+  },
+  {
+   "level_id": 115,
+   "pos": 118,
+   "reached": 2833,
+   "first_try_pass": 0.4959406989057536,
+   "avg_tries": 2.4468761030709496,
+   "help_share": 0.08365690081186022,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.002117896223085069
+  },
+  {
+   "level_id": 124,
+   "pos": 119,
+   "reached": 2794,
+   "first_try_pass": 0.4910522548317824,
+   "avg_tries": 2.5232641374373657,
+   "help_share": 0.08589835361488905,
+   "stuck_lost": 2,
+   "stuck_lost_rate": 0.0007158196134574087
+  },
+  {
+   "level_id": 125,
+   "pos": 120,
+   "reached": 2760,
+   "first_try_pass": 0.5681159420289855,
+   "avg_tries": 2.210144927536232,
+   "help_share": 0.08260869565217391,
+   "stuck_lost": 2,
+   "stuck_lost_rate": 0.0007246376811594203
+  },
+  {
+   "level_id": 131,
+   "pos": 121,
+   "reached": 2719,
+   "first_try_pass": 0.4619345347554248,
+   "avg_tries": 3.1971312982714233,
+   "help_share": 0.13424052960647298,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.001471129091577786
+  },
+  {
+   "level_id": 132,
+   "pos": 122,
+   "reached": 2662,
+   "first_try_pass": 0.3918106686701728,
+   "avg_tries": 2.983846731780616,
+   "help_share": 0.13636363636363635,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.0011269722013523666
+  },
+  {
+   "level_id": 133,
+   "pos": 123,
+   "reached": 2606,
+   "first_try_pass": 0.2528779739063699,
+   "avg_tries": 4.219877206446662,
+   "help_share": 0.15502686108979277,
+   "stuck_lost": 9,
+   "stuck_lost_rate": 0.0034535686876438986
+  },
+  {
+   "level_id": 134,
+   "pos": 124,
+   "reached": 2506,
+   "first_try_pass": 0.3172386272944932,
+   "avg_tries": 3.5534716679968077,
+   "help_share": 0.14046288906624102,
+   "stuck_lost": 7,
+   "stuck_lost_rate": 0.002793296089385475
+  },
+  {
+   "level_id": 142,
+   "pos": 125,
+   "reached": 2435,
+   "first_try_pass": 0.21273100616016427,
+   "avg_tries": 3.948665297741273,
+   "help_share": 0.18357289527720738,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.0024640657084188913
+  },
+  {
+   "level_id": 143,
+   "pos": 126,
+   "reached": 2368,
+   "first_try_pass": 0.36697635135135137,
+   "avg_tries": 3.1072635135135136,
+   "help_share": 0.12922297297297297,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.001266891891891892
+  },
+  {
+   "level_id": 144,
+   "pos": 127,
+   "reached": 2326,
+   "first_try_pass": 0.322871883061049,
+   "avg_tries": 3.7858985382631127,
+   "help_share": 0.18529664660361134,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 145,
+   "pos": 128,
+   "reached": 2272,
+   "first_try_pass": 0.29797535211267606,
+   "avg_tries": 4.13512323943662,
+   "help_share": 0.1914612676056338,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.0022007042253521128
+  },
+  {
+   "level_id": 146,
+   "pos": 129,
+   "reached": 2191,
+   "first_try_pass": 0.2829758101323597,
+   "avg_tries": 4.054769511638521,
+   "help_share": 0.10816978548607942,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.0027384755819260614
+  },
+  {
+   "level_id": 147,
+   "pos": 130,
+   "reached": 2135,
+   "first_try_pass": 0.3231850117096019,
+   "avg_tries": 3.8533957845433253,
+   "help_share": 0.11100702576112412,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.001873536299765808
+  },
+  {
+   "level_id": 148,
+   "pos": 131,
+   "reached": 2084,
+   "first_try_pass": 0.2317658349328215,
+   "avg_tries": 4.627159309021113,
+   "help_share": 0.1626679462571977,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.0023992322456813818
+  },
+  {
+   "level_id": 149,
+   "pos": 132,
+   "reached": 1994,
+   "first_try_pass": 0.4383149448345035,
+   "avg_tries": 3.175025075225677,
+   "help_share": 0.137913741223671,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.0015045135406218655
+  },
+  {
+   "level_id": 150,
+   "pos": 133,
+   "reached": 1963,
+   "first_try_pass": 0.3163525216505349,
+   "avg_tries": 3.992358634742741,
+   "help_share": 0.1793173713703515,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.0025471217524197657
+  },
+  {
+   "level_id": 151,
+   "pos": 134,
+   "reached": 1893,
+   "first_try_pass": 0.43475964078182777,
+   "avg_tries": 3.0179609086106707,
+   "help_share": 0.11251980982567353,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0005282620179609086
+  },
+  {
+   "level_id": 152,
+   "pos": 135,
+   "reached": 1860,
+   "first_try_pass": 0.443010752688172,
+   "avg_tries": 3.1129032258064515,
+   "help_share": 0.13709677419354838,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.0016129032258064516
+  },
+  {
+   "level_id": 153,
+   "pos": 136,
+   "reached": 1827,
+   "first_try_pass": 0.29939792008757526,
+   "avg_tries": 3.5194307608100712,
+   "help_share": 0.11877394636015326,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0005473453749315818
+  },
+  {
+   "level_id": 154,
+   "pos": 137,
+   "reached": 1776,
+   "first_try_pass": 0.4740990990990991,
+   "avg_tries": 2.570945945945946,
+   "help_share": 0.10191441441441441,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 155,
+   "pos": 138,
+   "reached": 1757,
+   "first_try_pass": 0.3386454183266932,
+   "avg_tries": 3.6920887877063175,
+   "help_share": 0.13659647125782584,
+   "stuck_lost": 2,
+   "stuck_lost_rate": 0.0011383039271485487
+  },
+  {
+   "level_id": 156,
+   "pos": 139,
+   "reached": 1717,
+   "first_try_pass": 0.30168899242865466,
+   "avg_tries": 3.838672102504368,
+   "help_share": 0.12055911473500291,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0005824111822947001
+  },
+  {
+   "level_id": 157,
+   "pos": 140,
+   "reached": 1679,
+   "first_try_pass": 0.2465753424657534,
+   "avg_tries": 4.783204288266825,
+   "help_share": 0.13936867182846932,
+   "stuck_lost": 2,
+   "stuck_lost_rate": 0.0011911852293031567
+  },
+  {
+   "level_id": 158,
+   "pos": 141,
+   "reached": 1641,
+   "first_try_pass": 0.3595368677635588,
+   "avg_tries": 3.6666666666666665,
+   "help_share": 0.13528336380255943,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0006093845216331506
+  },
+  {
+   "level_id": 159,
+   "pos": 142,
+   "reached": 1608,
+   "first_try_pass": 0.2568407960199005,
+   "avg_tries": 4.442164179104478,
+   "help_share": 0.13743781094527363,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0006218905472636816
+  },
+  {
+   "level_id": 160,
+   "pos": 143,
+   "reached": 1566,
+   "first_try_pass": 0.3441890166028097,
+   "avg_tries": 3.9393358876117497,
+   "help_share": 0.16794380587484037,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 161,
+   "pos": 144,
+   "reached": 1530,
+   "first_try_pass": 0.2954248366013072,
+   "avg_tries": 3.3326797385620917,
+   "help_share": 0.09019607843137255,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 164,
+   "pos": 145,
+   "reached": 1503,
+   "first_try_pass": 0.32934131736526945,
+   "avg_tries": 4.122421823020625,
+   "help_share": 0.1330671989354624,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0006653359946773121
+  },
+  {
+   "level_id": 171,
+   "pos": 146,
+   "reached": 1467,
+   "first_try_pass": 0.3776414451261077,
+   "avg_tries": 4.173824130879345,
+   "help_share": 0.13701431492842536,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 172,
+   "pos": 147,
+   "reached": 1440,
+   "first_try_pass": 0.42430555555555555,
+   "avg_tries": 2.977777777777778,
+   "help_share": 0.11041666666666666,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0006944444444444445
+  },
+  {
+   "level_id": 173,
+   "pos": 148,
+   "reached": 1415,
+   "first_try_pass": 0.31802120141342755,
+   "avg_tries": 3.9469964664310955,
+   "help_share": 0.1392226148409894,
+   "stuck_lost": 6,
+   "stuck_lost_rate": 0.004240282685512367
+  },
+  {
+   "level_id": 174,
+   "pos": 149,
+   "reached": 1382,
+   "first_try_pass": 0.29739507959479017,
+   "avg_tries": 3.885672937771346,
+   "help_share": 0.1714905933429812,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.000723589001447178
+  },
+  {
+   "level_id": 175,
+   "pos": 150,
+   "reached": 1357,
+   "first_try_pass": 0.3802505526897568,
+   "avg_tries": 3.2181282240235816,
+   "help_share": 0.13190862196020633,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 176,
+   "pos": 151,
+   "reached": 1338,
+   "first_try_pass": 0.27204783258594917,
+   "avg_tries": 5.289985052316891,
+   "help_share": 0.17488789237668162,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0007473841554559044
+  },
+  {
+   "level_id": 177,
+   "pos": 152,
+   "reached": 1304,
+   "first_try_pass": 0.21625766871165644,
+   "avg_tries": 5.913343558282208,
+   "help_share": 0.20245398773006135,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.0023006134969325155
+  },
+  {
+   "level_id": 187,
+   "pos": 153,
+   "reached": 1247,
+   "first_try_pass": 0.21892542101042503,
+   "avg_tries": 5.560545308740978,
+   "help_share": 0.18043303929430635,
+   "stuck_lost": 4,
+   "stuck_lost_rate": 0.0032076984763432237
+  },
+  {
+   "level_id": 188,
+   "pos": 154,
+   "reached": 1198,
+   "first_try_pass": 0.14357262103505844,
+   "avg_tries": 6.218697829716193,
+   "help_share": 0.24624373956594323,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.0025041736227045075
+  },
+  {
+   "level_id": 189,
+   "pos": 155,
+   "reached": 1126,
+   "first_try_pass": 0.20071047957371227,
+   "avg_tries": 5.9547069271758435,
+   "help_share": 0.1669626998223801,
+   "stuck_lost": 5,
+   "stuck_lost_rate": 0.004440497335701598
+  },
+  {
+   "level_id": 190,
+   "pos": 156,
+   "reached": 1086,
+   "first_try_pass": 0.18139963167587478,
+   "avg_tries": 5.651933701657459,
+   "help_share": 0.16206261510128914,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0009208103130755065
+  },
+  {
+   "level_id": 191,
+   "pos": 157,
+   "reached": 1047,
+   "first_try_pass": 0.2034383954154728,
+   "avg_tries": 6.002865329512894,
+   "help_share": 0.22063037249283668,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0009551098376313276
+  },
+  {
+   "level_id": 192,
+   "pos": 158,
+   "reached": 1005,
+   "first_try_pass": 0.19900497512437812,
+   "avg_tries": 4.812935323383084,
+   "help_share": 0.15920398009950248,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 193,
+   "pos": 159,
+   "reached": 988,
+   "first_try_pass": 0.22773279352226722,
+   "avg_tries": 4.926113360323886,
+   "help_share": 0.19736842105263158,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0010121457489878543
+  },
+  {
+   "level_id": 194,
+   "pos": 160,
+   "reached": 968,
+   "first_try_pass": 0.18801652892561985,
+   "avg_tries": 5.893595041322314,
+   "help_share": 0.18801652892561985,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 195,
+   "pos": 161,
+   "reached": 935,
+   "first_try_pass": 0.21283422459893048,
+   "avg_tries": 6.46096256684492,
+   "help_share": 0.17219251336898395,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 196,
+   "pos": 162,
+   "reached": 899,
+   "first_try_pass": 0.27919911012235815,
+   "avg_tries": 5.441601779755284,
+   "help_share": 0.2335928809788654,
+   "stuck_lost": 2,
+   "stuck_lost_rate": 0.002224694104560623
+  },
+  {
+   "level_id": 197,
+   "pos": 163,
+   "reached": 869,
+   "first_try_pass": 0.24165707710011508,
+   "avg_tries": 4.690448791714615,
+   "help_share": 0.13693901035673187,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0011507479861910242
+  },
+  {
+   "level_id": 198,
+   "pos": 164,
+   "reached": 845,
+   "first_try_pass": 0.23550295857988165,
+   "avg_tries": 5.4,
+   "help_share": 0.14319526627218934,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.0035502958579881655
+  },
+  {
+   "level_id": 199,
+   "pos": 165,
+   "reached": 808,
+   "first_try_pass": 0.30816831683168316,
+   "avg_tries": 4.262376237623762,
+   "help_share": 0.12004950495049505,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 200,
+   "pos": 166,
+   "reached": 790,
+   "first_try_pass": 0.2949367088607595,
+   "avg_tries": 4.545569620253165,
+   "help_share": 0.1,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 201,
+   "pos": 167,
+   "reached": 777,
+   "first_try_pass": 0.30115830115830117,
+   "avg_tries": 4.588159588159588,
+   "help_share": 0.14671814671814673,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.001287001287001287
+  },
+  {
+   "level_id": 202,
+   "pos": 168,
+   "reached": 757,
+   "first_try_pass": 0.3143989431968296,
+   "avg_tries": 4.655217965653897,
+   "help_share": 0.13606340819022458,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 203,
+   "pos": 169,
+   "reached": 742,
+   "first_try_pass": 0.46495956873315364,
+   "avg_tries": 2.9285714285714284,
+   "help_share": 0.11725067385444744,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 204,
+   "pos": 170,
+   "reached": 735,
+   "first_try_pass": 0.3619047619047619,
+   "avg_tries": 4.297959183673469,
+   "help_share": 0.1564625850340136,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0013605442176870747
+  },
+  {
+   "level_id": 205,
+   "pos": 171,
+   "reached": 724,
+   "first_try_pass": 0.2265193370165746,
+   "avg_tries": 5.8397790055248615,
+   "help_share": 0.12154696132596685,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0013812154696132596
+  },
+  {
+   "level_id": 206,
+   "pos": 172,
+   "reached": 706,
+   "first_try_pass": 0.3696883852691218,
+   "avg_tries": 4.038243626062323,
+   "help_share": 0.13031161473087818,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 207,
+   "pos": 173,
+   "reached": 689,
+   "first_try_pass": 0.36429608127721336,
+   "avg_tries": 4.030478955007257,
+   "help_share": 0.11756168359941944,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 208,
+   "pos": 174,
+   "reached": 680,
+   "first_try_pass": 0.3044117647058823,
+   "avg_tries": 4.877941176470588,
+   "help_share": 0.16029411764705884,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0014705882352941176
+  },
+  {
+   "level_id": 209,
+   "pos": 175,
+   "reached": 661,
+   "first_try_pass": 0.1951588502269289,
+   "avg_tries": 5.388804841149773,
+   "help_share": 0.1588502269288956,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 210,
+   "pos": 176,
+   "reached": 635,
+   "first_try_pass": 0.231496062992126,
+   "avg_tries": 5.573228346456693,
+   "help_share": 0.16220472440944883,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0015748031496062992
+  },
+  {
+   "level_id": 211,
+   "pos": 177,
+   "reached": 621,
+   "first_try_pass": 0.15780998389694043,
+   "avg_tries": 8.21256038647343,
+   "help_share": 0.20611916264090177,
+   "stuck_lost": 3,
+   "stuck_lost_rate": 0.004830917874396135
+  },
+  {
+   "level_id": 212,
+   "pos": 178,
+   "reached": 587,
+   "first_try_pass": 0.3321976149914821,
+   "avg_tries": 3.700170357751278,
+   "help_share": 0.11073253833049404,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 213,
+   "pos": 179,
+   "reached": 580,
+   "first_try_pass": 0.28793103448275864,
+   "avg_tries": 4.272413793103448,
+   "help_share": 0.15172413793103448,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 214,
+   "pos": 180,
+   "reached": 567,
+   "first_try_pass": 0.24514991181657847,
+   "avg_tries": 4.5661375661375665,
+   "help_share": 0.20634920634920634,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.001763668430335097
+  },
+  {
+   "level_id": 215,
+   "pos": 181,
+   "reached": 552,
+   "first_try_pass": 0.2427536231884058,
+   "avg_tries": 5.478260869565218,
+   "help_share": 0.15760869565217392,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.0018115942028985507
+  },
+  {
+   "level_id": 216,
+   "pos": 182,
+   "reached": 535,
+   "first_try_pass": 0.36074766355140186,
+   "avg_tries": 3.7046728971962617,
+   "help_share": 0.10467289719626169,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 217,
+   "pos": 183,
+   "reached": 527,
+   "first_try_pass": 0.24857685009487665,
+   "avg_tries": 4.834914611005693,
+   "help_share": 0.17267552182163187,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 218,
+   "pos": 184,
+   "reached": 507,
+   "first_try_pass": 0.2485207100591716,
+   "avg_tries": 4.968441814595661,
+   "help_share": 0.14398422090729784,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 219,
+   "pos": 185,
+   "reached": 491,
+   "first_try_pass": 0.36863543788187375,
+   "avg_tries": 3.745417515274949,
+   "help_share": 0.1079429735234216,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.002036659877800407
+  },
+  {
+   "level_id": 220,
+   "pos": 186,
+   "reached": 473,
+   "first_try_pass": 0.27061310782241016,
+   "avg_tries": 5.156448202959831,
+   "help_share": 0.1226215644820296,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 221,
+   "pos": 187,
+   "reached": 463,
+   "first_try_pass": 0.1857451403887689,
+   "avg_tries": 6.0345572354211665,
+   "help_share": 0.1468682505399568,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 222,
+   "pos": 188,
+   "reached": 450,
+   "first_try_pass": 0.3622222222222222,
+   "avg_tries": 4.671111111111111,
+   "help_share": 0.14444444444444443,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 223,
+   "pos": 189,
+   "reached": 439,
+   "first_try_pass": 0.2255125284738041,
+   "avg_tries": 5.667425968109339,
+   "help_share": 0.1776765375854214,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 224,
+   "pos": 190,
+   "reached": 429,
+   "first_try_pass": 0.16317016317016317,
+   "avg_tries": 7.5174825174825175,
+   "help_share": 0.16783216783216784,
+   "stuck_lost": 2,
+   "stuck_lost_rate": 0.004662004662004662
+  },
+  {
+   "level_id": 225,
+   "pos": 191,
+   "reached": 407,
+   "first_try_pass": 0.2727272727272727,
+   "avg_tries": 3.7665847665847667,
+   "help_share": 0.12285012285012285,
+   "stuck_lost": 1,
+   "stuck_lost_rate": 0.002457002457002457
+  },
+  {
+   "level_id": 226,
+   "pos": 192,
+   "reached": 399,
+   "first_try_pass": 0.3132832080200501,
+   "avg_tries": 4.177944862155388,
+   "help_share": 0.10776942355889724,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 227,
+   "pos": 193,
+   "reached": 390,
+   "first_try_pass": 0.36153846153846153,
+   "avg_tries": 3.841025641025641,
+   "help_share": 0.09743589743589744,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 231,
+   "pos": 194,
+   "reached": 378,
+   "first_try_pass": 0.17195767195767195,
+   "avg_tries": 5.751322751322752,
+   "help_share": 0.15608465608465608,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 232,
+   "pos": 195,
+   "reached": 363,
+   "first_try_pass": 0.2727272727272727,
+   "avg_tries": 4.798898071625344,
+   "help_share": 0.18181818181818182,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 233,
+   "pos": 196,
+   "reached": 353,
+   "first_try_pass": 0.3654390934844193,
+   "avg_tries": 3.456090651558074,
+   "help_share": 0.11614730878186968,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 234,
+   "pos": 197,
+   "reached": 347,
+   "first_try_pass": 0.3025936599423631,
+   "avg_tries": 4.760806916426513,
+   "help_share": 0.13256484149855907,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 235,
+   "pos": 198,
+   "reached": 341,
+   "first_try_pass": 0.26392961876832843,
+   "avg_tries": 5.882697947214076,
+   "help_share": 0.19941348973607037,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 236,
+   "pos": 199,
+   "reached": 333,
+   "first_try_pass": 0.4024024024024024,
+   "avg_tries": 3.105105105105105,
+   "help_share": 0.0990990990990991,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 237,
+   "pos": 200,
+   "reached": 328,
+   "first_try_pass": 0.21341463414634146,
+   "avg_tries": 6.689024390243903,
+   "help_share": 0.2225609756097561,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 238,
+   "pos": 201,
+   "reached": 317,
+   "first_try_pass": 0.20189274447949526,
+   "avg_tries": 6.451104100946372,
+   "help_share": 0.138801261829653,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 239,
+   "pos": 202,
+   "reached": 304,
+   "first_try_pass": 0.3125,
+   "avg_tries": 4.190789473684211,
+   "help_share": 0.13157894736842105,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 240,
+   "pos": 203,
+   "reached": 297,
+   "first_try_pass": 0.23905723905723905,
+   "avg_tries": 5.552188552188552,
+   "help_share": 0.15488215488215487,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 241,
+   "pos": 204,
+   "reached": 285,
+   "first_try_pass": 0.2982456140350877,
+   "avg_tries": 5.0,
+   "help_share": 0.14035087719298245,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 242,
+   "pos": 205,
+   "reached": 273,
+   "first_try_pass": 0.24175824175824176,
+   "avg_tries": 4.641025641025641,
+   "help_share": 0.1684981684981685,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 243,
+   "pos": 206,
+   "reached": 270,
+   "first_try_pass": 0.26666666666666666,
+   "avg_tries": 4.444444444444445,
+   "help_share": 0.11481481481481481,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 244,
+   "pos": 207,
+   "reached": 263,
+   "first_try_pass": 0.22433460076045628,
+   "avg_tries": 6.684410646387833,
+   "help_share": 0.1634980988593156,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 245,
+   "pos": 208,
+   "reached": 255,
+   "first_try_pass": 0.24705882352941178,
+   "avg_tries": 6.854901960784313,
+   "help_share": 0.1450980392156863,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 246,
+   "pos": 209,
+   "reached": 247,
+   "first_try_pass": 0.2874493927125506,
+   "avg_tries": 5.178137651821863,
+   "help_share": 0.1659919028340081,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 247,
+   "pos": 210,
+   "reached": 239,
+   "first_try_pass": 0.3305439330543933,
+   "avg_tries": 4.682008368200837,
+   "help_share": 0.12552301255230125,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 248,
+   "pos": 211,
+   "reached": 232,
+   "first_try_pass": 0.36637931034482757,
+   "avg_tries": 3.6982758620689653,
+   "help_share": 0.125,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 249,
+   "pos": 212,
+   "reached": 230,
+   "first_try_pass": 0.3,
+   "avg_tries": 4.852173913043479,
+   "help_share": 0.10434782608695652,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 250,
+   "pos": 213,
+   "reached": 222,
+   "first_try_pass": 0.3063063063063063,
+   "avg_tries": 4.792792792792793,
+   "help_share": 0.08558558558558559,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 251,
+   "pos": 214,
+   "reached": 212,
+   "first_try_pass": 0.2688679245283019,
+   "avg_tries": 6.382075471698113,
+   "help_share": 0.18396226415094338,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  },
+  {
+   "level_id": 252,
+   "pos": 215,
+   "reached": 204,
+   "first_try_pass": 0.3137254901960784,
+   "avg_tries": 5.3431372549019605,
+   "help_share": 0.1568627450980392,
+   "stuck_lost": 0,
+   "stuck_lost_rate": 0.0
+  }
+ ],
+ "after_fail": [
+  {
+   "fails_in_a_row": 1,
+   "n": 327612,
+   "continued": 0.9360035651929721
+  },
+  {
+   "fails_in_a_row": 2,
+   "n": 184837,
+   "continued": 0.9279960181132565
+  },
+  {
+   "fails_in_a_row": 3,
+   "n": 120050,
+   "continued": 0.9308788004997918
+  },
+  {
+   "fails_in_a_row": 4,
+   "n": 83838,
+   "continued": 0.9310217323886543
+  },
+  {
+   "fails_in_a_row": 5,
+   "n": 59315,
+   "continued": 0.9245890584169266
+  },
+  {
+   "fails_in_a_row": 6,
+   "n": 45124,
+   "continued": 0.9360650651537984
+  },
+  {
+   "fails_in_a_row": 7,
+   "n": 35061,
+   "continued": 0.9404466501240695
+  },
+  {
+   "fails_in_a_row": 8,
+   "n": 27022,
+   "continued": 0.9428983790985124
+  },
+  {
+   "fails_in_a_row": 9,
+   "n": 15011,
+   "continued": 0.94484045033642
+  },
+  {
+   "fails_in_a_row": 10,
+   "n": 47361,
+   "continued": 0.9522814129769219
+  }
+ ],
+ "after_win": {
+  "n": 1049838,
+  "continued": 0.9605501039207954
+ },
+ "lost_by_streak": [
+  {
+   "worst_streak": "0-2",
+   "players": 3064,
+   "lost_rate": 0.5590731070496083,
+   "avg_attempts": 34.970300261096604
+  },
+  {
+   "worst_streak": "3-5",
+   "players": 2878,
+   "lost_rate": 0.3558026407227241,
+   "avg_attempts": 88.18137595552467
+  },
+  {
+   "worst_streak": "6-10",
+   "players": 3033,
+   "lost_rate": 0.2113419057039235,
+   "avg_attempts": 190.44180679195517
+  },
+  {
+   "worst_streak": "11+",
+   "players": 1835,
+   "lost_rate": 0.13732970027247957,
+   "avg_attempts": 358.9956403269755
+  }
+ ],
+ "close_win": {
+  "share": 0.27075986961797915,
+  "raw": {
+   "diff": 0.0005296495979777186,
+   "lo": -0.00034646980787733466,
+   "hi": 0.001405769003832772,
+   "n": 1049838
+  },
+  "same_level": {
+   "diff": -0.004630292360880149,
+   "lo": -0.005552888462067332,
+   "hi": -0.003707696259692966,
+   "n": 1049838
+  },
+  "same_level_and_player": {
+   "diff": -0.003894053507512756,
+   "lo": -0.004805956720309465,
+   "hi": -0.002982150294716047,
+   "n": 1049838
+  }
+ },
+ "fifth_fail": {
+  "raw": {
+   "diff": 0.0060044574528489965,
+   "lo": 0.004283090204130368,
+   "hi": 0.007725824701567625,
+   "n": 945231
+  },
+  "same_level": {
+   "diff": -0.007868251709964254,
+   "lo": -0.009355462827649517,
+   "hi": -0.006381040592278991,
+   "n": 945231
+  }
+ },
+ "ab_test": [
+  {
+   "lost_rate_drop_points": 1,
+   "players_per_arm": 34742
+  },
+  {
+   "lost_rate_drop_points": 2,
+   "players_per_arm": 8615
+  },
+  {
+   "lost_rate_drop_points": 3,
+   "players_per_arm": 3796
+  },
+  {
+   "lost_rate_drop_points": 5,
+   "players_per_arm": 1341
+  }
+ ]
+}

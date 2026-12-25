@@ -1,0 +1,9 @@
+{
+ "cluster/k-means": 0.5966616965573792,
+ "cluster/Gaussian mixture": 0.42326735296258,
+ "cluster/fuzzy c-means": 0.8511400512529146,
+ "cluster/Ward": 0.8511400512529146,
+ "cluster/DTW + Ward": 0.8511400512529146,
+ "cluster/consensus clustering": 0.42326735296258,
+ "help/doubly robust": 0.8511400512529146
+}
